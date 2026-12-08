@@ -62,7 +62,7 @@ test = [
 # Development tools - pinned for dependabot updates
 dev = [
     "ruff==0.17.6",
-    "pyrefly==1.5.0",
+    "pyrefly==1.5.1",
     "skylos==5.8.0",
     "vulture==2.16",
     "coverage[toml]==7.18.0",
