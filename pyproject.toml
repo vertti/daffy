@@ -63,7 +63,7 @@ test = [
 dev = [
     "ruff==0.17.8",
     "pyrefly==1.5.3",
-    "skylos==5.12.2",
+    "skylos==5.13.0",
     "vulture==2.16",
     "coverage[toml]==7.18.0",
     "pytest-cov==7.1.0",
